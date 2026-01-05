@@ -46,6 +46,9 @@ const availableFeatures = new Set([
 
   // ADVERTISEMENT
   'read:ad:list',
+
+  // MONETIZATION
+  'read:monetization:analytics',
 ]);
 
 export default Object.freeze(availableFeatures);

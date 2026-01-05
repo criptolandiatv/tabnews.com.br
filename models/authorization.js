@@ -271,6 +271,10 @@ function filterOutput(user, feature, output) {
     ).ad_list;
   }
 
+  if (feature === 'read:monetization:analytics' && can(user, feature)) {
+    filteredOutputValues = output;
+  }
+
   // Force the clean up of "undefined" values
   return JSON.parse(JSON.stringify(filteredOutputValues));
 }
